@@ -1,60 +1,91 @@
 # AI-Assisted Web Development Portfolio
 
-I design and develop business websites using ChatGPT Sites and AI-assisted development workflows. This collection documents public website delivery, selected design decisions and the verification needed to assess application functionality.
+I design and develop business websites using ChatGPT Sites and AI-assisted workflows. This portfolio presents public website delivery, genuine interface captures and six documented case studies.
 
-**Primary domain:** Dubai property information, property marketing and agency collaboration.
+**Focus:** Dubai property information, marketing and agency collaboration. The reviewed examples are content and enquiry websites; backend delivery and AI functionality are documented only when verified.
 
-[Browse the public catalog](CATALOG.md) · [Download the catalog](catalog.csv) · [Review the evidence plan](EVIDENCE-PLAN.md)
+[Case studies](#reviewed-projects) · [Screenshot gallery](GALLERY.md) · [Public catalog](CATALOG.md) · [Review findings](REVIEW-FINDINGS.md) · [Inventory reconciliation](INVENTORY-RECONCILIATION.md)
 
-## Verified inventory
+![Project Investment ROI homepage](evidence/2026-12-16/project-investment-roi-desktop.jpg)
 
-| Observation on 16 December 2026 | Count |
-| --- | ---: |
+## Evidence at a glance
+
+| Observation, 16 December 2026 | Count / result |
+| --- | --- |
 | Owned Sites returned by the connected account | 264 |
-| Sites marked public | 145 |
-| Sites with a live URL recorded, across all access levels | 260 |
+| Public entries in the catalog | 145 |
+| Public websites reviewed in the browser | 6 |
+| Sampled internal destinations that loaded | 6 of 6 |
+| Genuine screenshots retained | 13 |
+| Sampled 390-pixel layouts | All six fit the initial viewport width |
+| Message delivery, customer adoption and business impact | Not measured |
 
-The reported total of 276 has not been reconciled. These are Site projects, not a verified count of unique products or customer deployments. Private/restricted project details are excluded from this public catalog. No visitor analytics or commercial outcomes are asserted.
+Counts describe Site records and a bounded review, not 264 independent production applications. [Inventory reconciliation](INVENTORY-RECONCILIATION.md) records the unresolved difference from the reported 276 and five repeated public-title groups.
 
-## Selected examples awaiting detailed review
+## Reviewed projects
 
-| Project | Purpose suggested by its title | Verification |
+| Project | Observed scope | Evidence |
 | --- | --- | --- |
-| [Project Investment ROI](https://projectinvestmentroi.com) | Property-investment information | Public inventory confirmed; calculations and integrations unverified |
-| [Dubai Property Holding](https://dubaipropertyholding.com) | Property business presentation | Public inventory confirmed; content and interaction review pending |
-| [Real Estate Agents Dubai](https://www.realestateagentsdubai.com) | Agency information | Public inventory confirmed; forms and delivery unverified |
-| [Dubai ROI Analysis](https://dubairoianalysis.com) | Investment-analysis presentation | Public inventory confirmed; methodology and functionality unverified |
-| [Dubai Property Marketing](https://www.dubaipropertymarketing.com) | Property marketing | Public inventory confirmed; integrations unverified |
-| [Top Property Agency](https://toppropertyagency.com) | Agency comparison | Public inventory confirmed; source accuracy and comparison review pending |
+| [Project Investment ROI](https://projectinvestmentroi.com/) | Property-information and enquiry website | [Case study](case-studies/project-investment-roi.md) |
+| [Dubai Property Holding](https://dubaipropertyholding.com/) | Long-term ownership information website | [Case study](case-studies/dubai-property-holding.md) |
+| [Real Estate Agents Dubai](https://www.realestateagentsdubai.com/) | Agency-partnership marketing website | [Case study](case-studies/real-estate-agents-dubai.md) |
+| [Dubai ROI Analysis](https://dubairoianalysis.com/) | Property-return education website | [Case study](case-studies/dubai-roi-analysis.md) |
+| [Dubai Property Marketing](https://www.dubaipropertymarketing.com/) | Property-marketing services website | [Case study](case-studies/dubai-property-marketing.md) |
+| [Top Property Agency](https://toppropertyagency.com/) | Editorial agency-directory website | [Case study](case-studies/top-property-agency.md) |
 
-Selection is provisional. These links are inventory examples, not an endorsement of financial claims or a ranking of engineering quality.
+Lead examples for a design walkthrough: Project Investment ROI for structured navigation, Dubai ROI Analysis for explanatory content, and Top Property Agency for directory presentation. This is an editorial selection, not an engineering ranking.
 
-## Engineering case-study standard
+## A complete observed website journey
 
-Each featured project will document:
-1. Intended user and business problem.
-2. My contribution and AI-assisted development process.
-3. Implemented interface and supported interactions.
-4. Backend services, data sources and integrations actually verified.
-5. Responsive layout and accessibility observations.
-6. Test evidence, limitations and unresolved issues.
-7. Source availability and ownership/publication constraints.
-8. Maintenance and update procedure.
+```mermaid
+flowchart LR
+    A[Public homepage] --> B[Research or service information]
+    B --> C[Internal guide or comparison content]
+    C --> D[Enquiry form or external contact link]
+    D --> E[Visitor-controlled email or WhatsApp handoff]
+```
 
-## Portfolio scope
+Homepage and sampled internal navigation were verified. Forms, visible delivery descriptions and required-field attributes were inspected without submitting enquiries. Destination delivery, CRM persistence and lead follow-up remain separate integration checks.
 
-Marketing websites, browser-local interactive tools and connected applications have different engineering scopes. Case studies will state which one was observed.
+The collection complements my [n8n automation portfolio](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio) and [AI engineering portfolio](https://huggingface.co/spaces/shahhussain5592/AI-Engineering-Portfolio). No connection between a particular website and those systems is implied without evidence.
 
-A visible contact form does not establish successful delivery. A calculator requires formula and edge-case verification. A sign-in screen does not establish working identity. Published URLs do not establish search indexing or customer adoption.
+## Engineering contribution and approach
 
-## Source and reproducibility
+My work uses AI-assisted website development, information architecture, visual design and iterative review. These case studies document observable behaviour and current limitations. Source-history authorship, source availability, third-party assets and commercial publishing rights require project-specific review.
 
-This initial repository contains a public inventory and review plan. Individual application source has not been imported or audited. Availability of source will be recorded per project, with credentials, private records and deployment secrets excluded.
+The review retained desktop/mobile screenshots, inspected document headings and form attributes, opened sampled internal destinations and exercised bounded FAQ interactions. An Arabic-language observation identified domain terminology needing correction.
+
+[Recorded observations](evidence/2026-12-16/browser-observations.json) · [Screenshot checksums](evidence/2026-12-16/SHA256.json) · [Review method and limits](REVIEW-FINDINGS.md)
+
+## Improvements identified
+
+- Review Arabic property terminology and stable language/direction behaviour.
+- Verify enquiry handoffs with an approved recipient and observed receipt.
+- Support prominent company/commission claims and directory selection with dated sources.
+- Improve telephone-input semantics and conduct deeper accessibility checks.
+- Document actual source and integration boundaries for each featured application.
+
+These improvements are tracked in [the findings](REVIEW-FINDINGS.md). The reviewed hosted Sites were not modified or redeployed.
+
+## Reproduce this portfolio evidence
+
+1. Browse a case study and repeat its read-only steps.
+2. Compare current behaviour with the dated captures; websites may change.
+3. Run `python scripts/verify_portfolio.py` to validate catalog structure, local links, screenshot hashes and recorded sample dimensions.
+
+The script validates the repository package; it does not rerun a browser audit or certify website functionality. No dependency installation is required.
+
+## More projects
+
+[145-entry public website catalog](CATALOG.md) · [CSV download](catalog.csv)
+
+Six entries have bounded browser observations. The remaining 139 retain inventory-only status. Restricted Site details and visitor data are excluded.
 
 ## Author
 
-Shah Hussain Bangash
+**Shah Hussain Bangash**
 
-[GitHub](https://github.com/shah-hussain-bangash) · [AI engineering portfolio](https://huggingface.co/spaces/shahhussain5592/AI-Engineering-Portfolio)
+[GitHub](https://github.com/shah-hussain-bangash) · [LinkedIn](https://www.linkedin.com/in/shah-hussain-bangash-8b3b87141/) · [AI engineering portfolio](https://huggingface.co/spaces/shahhussain5592/AI-Engineering-Portfolio)
 
-The collection complements my AI engineering projects. Career-relevant case studies will emphasize verified integration, testing, maintainability and delivery ownership.
+For additional web-delivery case studies, see [Zenith Group Web Development Portfolio](https://github.com/shah-hussain-bangash/zenith-group-web-development-portfolio). This repository focuses on the ChatGPT Sites catalog and its dated interface review.
+

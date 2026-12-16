@@ -1,0 +1,15 @@
+name: Portfolio evidence integrity
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  recorded-package:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Validate catalog, case studies, local links and screenshot hashes
+        run: python3 scripts/verify_portfolio.py

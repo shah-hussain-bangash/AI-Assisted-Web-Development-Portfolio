@@ -6,15 +6,15 @@ Inventory observed 16 December 2026. This lists 145 Sites marked public in the c
 | --- | --- | --- |
 | Buy Property in Dubai for Investment | [Open website](https://buypropertyindubaiforinvestment.com) | Functional review pending |
 | High ROI Investment | [Open website](https://highroiinvesment.com) | Functional review pending |
-| Project Investment ROI | [Open website](https://projectinvestmentroi.com) | Functional review pending |
+| Project Investment ROI | [Open website](https://projectinvestmentroi.com) | [Bounded browser review](case-studies/project-investment-roi.md) |
 | What Are the Best Investment | [Open website](https://whatarethebestinvestment.com) | Functional review pending |
 | How to Invest in Dubai | [Open website](https://howtoinvestindubai.com) | Functional review pending |
 | Invest in Property in Dubai | [Open website](https://investinpropertyindubai.com) | Functional review pending |
 | What Is the Commission in Dubai Real Estate | [Open website](https://whatisthecommissionindubairealestate.com) | Functional review pending |
 | Overseas Brokers to Work With Dubai Developers | [Open website](https://overseasbrokerstoworkwithdubaidevelopers.zenithdevelo-8780.chatgpt.site) | Functional review pending |
-| Real Estate Agents Dubai | [Open website](https://www.realestateagentsdubai.com) | Functional review pending |
+| Real Estate Agents Dubai | [Open website](https://www.realestateagentsdubai.com) | [Bounded browser review](case-studies/real-estate-agents-dubai.md) |
 | How to Choose a Real Estate Agent in Dubai | [Open website](https://howtochoosearealestateagent.zenithdevelo-8780.chatgpt.site) | Functional review pending |
-| Dubai Property Holding | [Open website](https://dubaipropertyholding.com) | Functional review pending |
+| Dubai Property Holding | [Open website](https://dubaipropertyholding.com) | [Bounded browser review](case-studies/dubai-property-holding.md) |
 | Dubailand Property — Zenith Group | [Open website](https://dubailandproperty.com) | Functional review pending |
 | Can International Agents Get Commission from Dubai Developers? | [Open website](https://canforeignagentsearncommissionindubai.com) | Functional review pending |
 | Best Off Plan Deals — Dubai Property by Zenith | [Open website](https://bestoffplandeals.com) | Functional review pending |
@@ -51,7 +51,7 @@ Inventory observed 16 December 2026. This lists 145 Sites marked public in the c
 | Good Time to Buy Property — Dubai Property Guide | [Open website](https://goodtimetobuyproperty.com) | Functional review pending |
 | Off-Plan Opportunities — Dubai | [Open website](https://off-planopportunities.com) | Functional review pending |
 | Freehold Areas in Dubai | [Open website](https://freeholdareasindubai.com) | Functional review pending |
-| Dubai ROI Analysis | [Open website](https://dubairoianalysis.com) | Functional review pending |
+| Dubai ROI Analysis | [Open website](https://dubairoianalysis.com) | [Bounded browser review](case-studies/dubai-roi-analysis.md) |
 | Alternative to Off Plan Dubai — Zenith Group | [Open website](https://www.alternativetooffplandubai.com) | Functional review pending |
 | Dubai Pool Investment | [Open website](https://pool-property-replica.zenithdevelo-8780.chatgpt.site) | Functional review pending |
 | Top Design Consultancy Dubai | [Open website](https://top-design-consultancy-dubai-replica.zenithdevelo-8780.chatgpt.site) | Functional review pending |
@@ -126,7 +126,7 @@ Inventory observed 16 December 2026. This lists 145 Sites marked public in the c
 | Will Price Rise in Dubai Property | [Open website](https://willpriceriseindubaiproperty.com) | Functional review pending |
 | Is Dubai Property Market Stable? | [Open website](https://www.isdubaipropertymarketstable.com) | Functional review pending |
 | Property Market Forecast | [Open website](https://propertymarketforecast.com) | Functional review pending |
-| Dubai Property Marketing | [Open website](https://www.dubaipropertymarketing.com) | Functional review pending |
+| Dubai Property Marketing | [Open website](https://www.dubaipropertymarketing.com) | [Bounded browser review](case-studies/dubai-property-marketing.md) |
 | Secondary Market Property — Dubai Resale Guide | [Open website](https://www.secondarymarketproperty.com) | Functional review pending |
 | Average Rental Yield Dubai | [Open website](https://averagerentalyielddubai.com) | Functional review pending |
 | Best Dubai UAE | [Open website](https://bestdubaiuae.com) | Functional review pending |
@@ -143,9 +143,10 @@ Inventory observed 16 December 2026. This lists 145 Sites marked public in the c
 | Zenith Group — Dubai Property Insights | [Open website](https://zenith-dubai-market-review.zenithdevelo-8780.chatgpt.site) | Functional review pending |
 | Best Deals on Property — Zenith Group | [Open website](https://bestdealsonproperty-zenith.zenithdevelo-8780.chatgpt.site) | Functional review pending |
 | Top Real Estate in UAE | [Open website](https://www.toprealestateinuae.com) | Functional review pending |
-| Top Property Agency in Dubai: Compare 10 Agencies | [Open website](https://toppropertyagency.com) | Functional review pending |
+| Top Property Agency in Dubai: Compare 10 Agencies | [Open website](https://toppropertyagency.com) | [Bounded browser review](case-studies/top-property-agency.md) |
 | Best Real Estate in Dubai | [Open website](https://bestrealestateindubai.com) | Functional review pending |
 | Best Property Agency — Dubai | [Open website](https://best-property-agency-dubai-guide.zenithdevelo-8780.chatgpt.site) | Functional review pending |
 | Real Estate Consultant Dubai | [Open website](https://real-estate-consultant-dubai-review.zenithdevelo-8780.chatgpt.site) | Functional review pending |
 | Dubai Real Estate Agency — Updated Images | [Open website](https://dubai-real-estate-unique-it.zenithdevelo-8780.chatgpt.site) | Functional review pending |
 | Real Estate Property Agency — Dubai | [Open website](https://realestate-property-agency-dubai.zenithdevelo-8780.chatgpt.site) | Functional review pending |
+

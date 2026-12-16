@@ -1,0 +1,54 @@
+# Inventory reconciliation
+
+Observed 16 December 2026 through the connected Sites account.
+
+| Measure | Observed count |
+| --- | ---: |
+| Owned projects, six pages with terminal cursor | 264 |
+| Unique owned project IDs | 264 |
+| Public owned projects | 145 |
+| Custom-access owned projects | 119 |
+| Owned projects with a recorded live URL | 260 |
+| Unique recorded live URLs across owned projects | 260 |
+| Shared editable projects, separate completed listing | 1 |
+| Distinct public titles | 137 |
+| Repeated public title groups | 5 |
+
+The separate editor listing does not explain the difference from the owner-reported 276. Owned count differs by 12; including the one shared editable listing yields 265 listed entries, still not evidence of 276. Deleted projects, other accounts and historical versions were not inspected. Do not attribute the difference to any of those without evidence.
+
+Repeated titles identify review candidates; they do not establish identical source or duplicate products. Unique titles also do not establish distinct implementations.
+
+## Public title groups to review
+
+### Can International Agents Get Commission from Dubai Developers?
+
+- [canforeignagentsearncommissionindubai.com](https://canforeignagentsearncommissionindubai.com)
+- [caninternationalagentsgetcommissionfromdubaidevelopers.com](https://caninternationalagentsgetcommissionfromdubaidevelopers.com)
+
+### Partner Real Estate Agency Dubai
+
+- [partnerrealestateagencydubai.com](https://partnerrealestateagencydubai.com)
+- [partner-real-estate-agency-dubai.zenithdevelo-8780.chatgpt.site](https://partner-real-estate-agency-dubai.zenithdevelo-8780.chatgpt.site)
+
+### Buy Bulk Floor for Investment
+
+- [www.whatisthebestrealestateinvestmentin2026.com](https://www.whatisthebestrealestateinvestmentin2026.com)
+- [www.highroiinpropertyinvestment.com](https://www.highroiinpropertyinvestment.com)
+- [www.buybulkfloorforinvestment.com](https://www.buybulkfloorforinvestment.com)
+
+### Real Estate Property Development
+
+- [www.investindevelopment.com](https://www.investindevelopment.com)
+- [www.realestatedevelopmentproperties.com](https://www.realestatedevelopmentproperties.com)
+- [www.realestatedevelopmentinvestment.com](https://www.realestatedevelopmentinvestment.com)
+- [www.realestatepropertydevelopment.com](https://www.realestatepropertydevelopment.com)
+
+### Zenith Group | Dubai Property Insights
+
+- [zenith-insights-review-73f9b.zenithdevelo-8780.chatgpt.site](https://zenith-insights-review-73f9b.zenithdevelo-8780.chatgpt.site)
+- [zenith-dubai-market-review.zenithdevelo-8780.chatgpt.site](https://zenith-dubai-market-review.zenithdevelo-8780.chatgpt.site)
+
+## Publication boundary
+
+The public catalog excludes titles, URLs, project IDs and access lists for restricted/shared projects. The count of project records should not be promoted as a count of independent production applications, customers or proven lead-generation systems.
+

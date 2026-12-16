@@ -1,35 +1,28 @@
-# Evidence and improvement plan
+# Evidence delivery status
 
-## Inventory boundary
+## Completed on 16 December 2026
 
-The account returned 264 owned Site projects in six pages on 16 December 2026, with no continuation cursor. There were 145 public projects and 260 recorded live URLs across all access levels. This is metadata inspection, not a browser audit.
+- Owned inventory paginated to its terminal cursor: 264 project IDs.
+- Separate editor inventory checked: one shared editable project.
+- Public-only catalog: 145 entries.
+- Repeated-title reconciliation: five groups, without asserting identical implementations.
+- Six homepage and internal-route reviews.
+- Six desktop and six confirmed 390 × 844 captures, plus one Arabic-state capture.
+- Three retained FAQ disclosure states and an additional visually observed agency FAQ.
+- Six case studies with observed scope, contribution boundaries and reproduction steps.
+- Findings and acceptance criteria for the owning Site chats.
+- Repository integrity checker and screenshot checksums.
 
-The private working inventory is intentionally excluded from the public package.
+## Remaining external acceptance and optional expansion
 
-## Required review for each flagship
+- Reconcile the reported 276 against an authoritative independent historical/account list. The current lists do not explain the difference.
+- Inspect further catalog entries if expanding beyond the selected six.
+- Verify message delivery using an expressly approved test recipient.
+- Perform deep accessibility, device and localization review.
+- Apply and publish Site-source fixes through the owning project workflows.
+- Measure adoption, analytics and business outcomes in an approved pilot.
 
-- Inspect the actual published desktop and mobile experience.
-- Check navigation, headings, image descriptions, contrast, keyboard use and layout overflow.
-- Test permitted read-only interactions using clearly synthetic inputs.
-- For forms, document validation and prepare an explicitly authorized test of the destination.
-- For calculators, independently verify formulas, inputs, rounding and failure states.
-- Verify any claimed identity, persistence, API or CRM integration.
-- Identify demo/sample values and unavailable components.
-- Record Site version/date and screenshot provenance.
-- Review factual claims and citations appropriate to the site's subject.
-- Capture broken links, errors and remediation acceptance criteria.
-- Keep published measurements separate from design intent.
-- Obtain source with supported Site tooling only where needed for authorized changes.
+These items are not represented as completed. This delivery completes the selected portfolio review and case-study package, not an audit of every Site or a production release of the underlying websites.
 
-## Priority deliverables
+See [findings](REVIEW-FINDINGS.md), [inventory reconciliation](INVENTORY-RECONCILIATION.md) and [the gallery](GALLERY.md).
 
-1. Reconcile the 276 claim, variants and domains.
-2. Audit six provisional public examples; select final flagships on observed quality.
-3. Publish case studies with genuine screenshots and reproducible verification.
-4. Fix confirmed issues in the owning Site/project chat.
-5. Add portfolio README link to the GitHub profile after the package is published.
-6. Extend the catalog only with verified public metadata.
-
-## Publishing boundaries
-
-Do not change Site audience, activate integrations or publish Site edits as part of inventory work. No private project IDs, restricted URLs, visitor data, credentials or source archives belong in the public catalog.

@@ -1,0 +1,1094 @@
+{
+  "date": "2026-12-16",
+  "scope": "Six public homepages, one internal destination each, sampled FAQ interactions, desktop and 390px mobile layout. No enquiries sent.",
+  "sites": [
+    {
+      "slug": "project-investment-roi",
+      "desktop": {
+        "brokenLocalAnchors": [],
+        "documentWidth": 1265,
+        "forms": [
+          {
+            "action": null,
+            "fields": [
+              {
+                "label": null,
+                "required": false,
+                "type": "hidden"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "hidden"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "hidden"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "hidden"
+              },
+              {
+                "label": "Name",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Email",
+                "required": true,
+                "type": "email"
+              },
+              {
+                "label": "Phone",
+                "required": true,
+                "type": "number"
+              },
+              {
+                "label": "Budget",
+                "required": true,
+                "type": "number"
+              },
+              {
+                "label": "Area Preference",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Message",
+                "required": true,
+                "type": "textarea"
+              }
+            ],
+            "method": "post"
+          }
+        ],
+        "h1": [
+          "Project Investment ROIin Dubai"
+        ],
+        "images": [
+          {
+            "alt": "Project Investment ROI in Dubai",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai development investment offers: waterfront apartment interior at sunset",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai off-plan property development under construction with tower cranes",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai apartment development with shared landscaped grounds and swimming pool",
+            "loaded": true
+          },
+          {
+            "alt": "Reviewing legal documents for a Dubai property investment",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai villa with a private swimming pool and landscaped palm garden. Dubai Project ROI Insights",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai waterfront skyline across the marina",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai Property Development",
+            "loaded": true
+          },
+          {
+            "alt": "Zenith Group",
+            "loaded": true
+          },
+          {
+            "alt": "Logos of Zenith subsidiary companies",
+            "loaded": true
+          }
+        ],
+        "title": "Project Investment ROI In Dubai: 6 Smart Checks",
+        "url": "https://projectinvestmentroi.com/",
+        "viewport": {
+          "height": 720,
+          "width": 1280
+        }
+      },
+      "mobile": {
+        "dir": "",
+        "documentWidth": 375,
+        "h1": "Project Investment ROIin Dubai",
+        "lang": "ar",
+        "navigationButtons": [
+          {
+            "expanded": "false",
+            "label": null,
+            "text": "Menu"
+          }
+        ],
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    },
+    {
+      "slug": "dubai-property-holding",
+      "desktop": {
+        "brokenLocalAnchors": [],
+        "documentWidth": 1265,
+        "forms": [
+          {
+            "action": null,
+            "fields": [
+              {
+                "label": "Name",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Email",
+                "required": true,
+                "type": "email"
+              },
+              {
+                "label": "Phone",
+                "required": true,
+                "type": "tel"
+              },
+              {
+                "label": "Budget",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Area Preference",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Message",
+                "required": true,
+                "type": "textarea"
+              },
+              {
+                "label": "I agree to be contacted about my enquiry.",
+                "required": true,
+                "type": "checkbox"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              }
+            ],
+            "method": "get"
+          },
+          {
+            "action": "//translate.googleapis.com/translate_voting?client=te",
+            "fields": [
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              }
+            ],
+            "method": "post"
+          }
+        ],
+        "h1": [
+          "Dubai Property Holding"
+        ],
+        "images": [
+          {
+            "alt": "Dubai Property Holding",
+            "loaded": true
+          },
+          {
+            "alt": "Google ترجمة",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai real estate for Off-Plan Property",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai real estate for Ready Property",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai real estate for Pooled Participation",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai real estate for Joint Venture",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai real estate for Development Partnership",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai Property Holding",
+            "loaded": true
+          },
+          {
+            "alt": "Zenith Group",
+            "loaded": false
+          },
+          {
+            "alt": "Zenith subsidiary company logos",
+            "loaded": false
+          },
+          {
+            "alt": "",
+            "loaded": true
+          }
+        ],
+        "title": "Dubai Property Holding | Long-Term Real Estate Planning",
+        "url": "https://dubaipropertyholding.com/",
+        "viewport": {
+          "height": 720,
+          "width": 1280
+        }
+      },
+      "mobile": {
+        "dir": "",
+        "documentWidth": 375,
+        "h1": "Dubai Property Holding",
+        "lang": "en",
+        "navigationButtons": [],
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    },
+    {
+      "slug": "real-estate-agents-dubai",
+      "desktop": {
+        "brokenLocalAnchors": [],
+        "documentWidth": 1265,
+        "forms": [
+          {
+            "action": null,
+            "fields": [
+              {
+                "label": "Name",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Email",
+                "required": true,
+                "type": "email"
+              },
+              {
+                "label": "Phone",
+                "required": true,
+                "type": "tel"
+              },
+              {
+                "label": "Budget",
+                "required": true,
+                "type": "number"
+              },
+              {
+                "label": "Area Preference",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Message",
+                "required": true,
+                "type": "textarea"
+              }
+            ],
+            "method": "get"
+          }
+        ],
+        "h1": [
+          "Real Estate Agents In Dubai"
+        ],
+        "images": [
+          {
+            "alt": "Real Estate Agents Dubai",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai Property Development",
+            "loaded": false
+          },
+          {
+            "alt": "Zenith Group",
+            "loaded": false
+          },
+          {
+            "alt": "Zenith subsidiary company logos",
+            "loaded": false
+          }
+        ],
+        "title": "Real Estate Agents Dubai | Premium Investment Opportunities",
+        "url": "https://www.realestateagentsdubai.com/",
+        "viewport": {
+          "height": 720,
+          "width": 1280
+        }
+      },
+      "mobile": {
+        "dir": "",
+        "documentWidth": 375,
+        "h1": "Real Estate Agents In Dubai",
+        "lang": "en-US",
+        "navigationButtons": [],
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    },
+    {
+      "slug": "dubai-roi-analysis",
+      "desktop": {
+        "brokenLocalAnchors": [],
+        "documentWidth": 1265,
+        "forms": [
+          {
+            "action": null,
+            "fields": [
+              {
+                "label": "Name",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Email",
+                "required": true,
+                "type": "email"
+              },
+              {
+                "label": "Phone",
+                "required": true,
+                "type": "tel"
+              },
+              {
+                "label": "Budget",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Area Preference",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Message",
+                "required": true,
+                "type": "textarea"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              }
+            ],
+            "method": "get"
+          }
+        ],
+        "h1": [
+          "Dubai ROI AnalysisUnderstand the return.See the full picture."
+        ],
+        "images": [
+          {
+            "alt": "Dubai ROI Analysis — Property insights by Zenith Group",
+            "loaded": true
+          },
+          {
+            "alt": "Off-plan property",
+            "loaded": false
+          },
+          {
+            "alt": "Ready property",
+            "loaded": false
+          },
+          {
+            "alt": "Pooled investment",
+            "loaded": false
+          },
+          {
+            "alt": "Joint venture",
+            "loaded": false
+          },
+          {
+            "alt": "Land development",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai ROI Analysis — Property insights by Zenith Group",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai Property Development",
+            "loaded": true
+          },
+          {
+            "alt": "Zenith Group",
+            "loaded": true
+          },
+          {
+            "alt": "Zenith Group subsidiary companies",
+            "loaded": false
+          }
+        ],
+        "title": "Dubai ROI Analysis | Property Returns & Rental Yield",
+        "url": "https://dubairoianalysis.com/",
+        "viewport": {
+          "height": 720,
+          "width": 1280
+        }
+      },
+      "mobile": {
+        "dir": "ltr",
+        "documentWidth": 375,
+        "h1": "Dubai ROI AnalysisUnderstand the return.See the full picture.",
+        "lang": "en",
+        "navigationButtons": [],
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    },
+    {
+      "slug": "dubai-property-marketing",
+      "desktop": {
+        "brokenLocalAnchors": [],
+        "documentWidth": 1265,
+        "forms": [
+          {
+            "action": null,
+            "fields": [
+              {
+                "label": "Name",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Email",
+                "required": true,
+                "type": "email"
+              },
+              {
+                "label": "Phone",
+                "required": true,
+                "type": "tel"
+              },
+              {
+                "label": "Budget",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Area Preference",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Message",
+                "required": true,
+                "type": "textarea"
+              },
+              {
+                "label": null,
+                "required": false,
+                "type": "text"
+              }
+            ],
+            "method": "get"
+          }
+        ],
+        "h1": [
+          "Dubai PropertyMarketing"
+        ],
+        "images": [
+          {
+            "alt": "Dubai Property Marketing",
+            "loaded": true
+          },
+          {
+            "alt": "Contemporary off-plan residential concept",
+            "loaded": false
+          },
+          {
+            "alt": "Completed apartment building",
+            "loaded": false
+          },
+          {
+            "alt": "Furnished rental apartment",
+            "loaded": false
+          },
+          {
+            "alt": "Architecture model and development plans",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai urban development plot",
+            "loaded": false
+          },
+          {
+            "alt": "Dubai Property Marketing",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai Property Development",
+            "loaded": false
+          },
+          {
+            "alt": "Zenith Group",
+            "loaded": false
+          },
+          {
+            "alt": "Zenith Group subsidiary company logos",
+            "loaded": false
+          }
+        ],
+        "title": "Dubai Property Marketing | Property Presentation & Enquiries",
+        "url": "https://www.dubaipropertymarketing.com/",
+        "viewport": {
+          "height": 720,
+          "width": 1280
+        }
+      },
+      "mobile": {
+        "dir": "",
+        "documentWidth": 375,
+        "h1": "Dubai PropertyMarketing",
+        "lang": "en",
+        "navigationButtons": [],
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    },
+    {
+      "slug": "top-property-agency",
+      "desktop": {
+        "brokenLocalAnchors": [],
+        "documentWidth": 1265,
+        "forms": [
+          {
+            "action": "https://wa.me/971523632791",
+            "fields": [
+              {
+                "label": "Name",
+                "required": true,
+                "type": "text"
+              },
+              {
+                "label": "Email",
+                "required": true,
+                "type": "email"
+              },
+              {
+                "label": "Phone",
+                "required": false,
+                "type": "tel"
+              },
+              {
+                "label": "Budget",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Area Preference",
+                "required": false,
+                "type": "text"
+              },
+              {
+                "label": "Message",
+                "required": true,
+                "type": "textarea"
+              }
+            ],
+            "method": "get"
+          }
+        ],
+        "h1": [
+          "Top Property Agency in Dubai"
+        ],
+        "images": [
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "",
+            "loaded": false
+          },
+          {
+            "alt": "",
+            "loaded": false
+          },
+          {
+            "alt": "",
+            "loaded": false
+          },
+          {
+            "alt": "",
+            "loaded": false
+          },
+          {
+            "alt": "",
+            "loaded": true
+          },
+          {
+            "alt": "Dubai Property Development",
+            "loaded": false
+          },
+          {
+            "alt": "Zenith Group",
+            "loaded": false
+          },
+          {
+            "alt": "Zenith Subsidiary Companies",
+            "loaded": false
+          }
+        ],
+        "title": "Top Property Agency in Dubai",
+        "url": "https://toppropertyagency.com/",
+        "viewport": {
+          "height": 720,
+          "width": 1280
+        }
+      },
+      "mobile": {
+        "dir": "ltr",
+        "documentWidth": 375,
+        "h1": "Top Property Agency in Dubai",
+        "lang": "en",
+        "navigationButtons": [],
+        "viewport": {
+          "height": 844,
+          "width": 390
+        }
+      }
+    }
+  ],
+  "navigation": [
+    {
+      "slug": "project-investment-roi",
+      "url": "https://projectinvestmentroi.com/current-offers/",
+      "observed": {
+        "excerpt": "— Current Offers \n\nDubai DevelopmentInvestment Offers \n\nReview the project. Understand the costs. Assess potential ROI. \n\n\t\t\t\t\t\t\t\t\tReview Dubai development investment offers by structure, funding needs and exit terms. Confirm current availability, pricing and project documents before shortlisting an opportunity.\n\n \n\n\n\n\n\n\n\nExplore Dubai Development Investment Offers \n\nDubai development investment offers below illustrate different participation routes rather than confirmed available inventory.How do Dubai development investment offers differ?Use ",
+        "h1": [
+          "Dubai DevelopmentInvestment Offers"
+        ],
+        "title": "Dubai Development Investment Offers: 4 Smart Routes",
+        "url": "https://projectinvestmentroi.com/current-offers/"
+      }
+    },
+    {
+      "slug": "dubai-property-holding",
+      "url": "https://dubaipropertyholding.com/about-us/",
+      "observed": {
+        "excerpt": "About Dubai Property Holding   A Clearer View of Property Ownership   Explore Zenith Group and a considered approach to long-term property ownership in Dubai.     Book Free Consultation          WHO WE ARE   Understanding Property. Planning for the Long Term.   Zenith Group’s published company overview presents an integrated property development business in Dubai. Its reference portfolio covers development, construction, interiors, and rental management. Dubai Property Holding brings this context together with practical ownership research.We en",
+        "h1": [
+          "About Dubai Property Holding"
+        ],
+        "title": "About Dubai Property Holding | Zenith Group & Our Approach",
+        "url": "https://dubaipropertyholding.com/about-us/"
+      }
+    },
+    {
+      "slug": "real-estate-agents-dubai",
+      "url": "https://www.realestateagentsdubai.com/dubai-real-estate-agents-collaboration/",
+      "observed": {
+        "excerpt": "Dubai Real Estate Agents Collaboration\n\n\nConnect, collaborate, and grow with a powerful Dubai Real Estate Agents Collaboration platform built for agencies, freelance agents, and global property professionals. Access exclusive property opportunities, premium projects, investment proposals, lead protection tools, marketing resources, and a dedicated dashboard designed to simplify real estate operations. Join a trusted network that helps agents expand their reach, increase commissions, and build successful partnerships in Dubai’s thriving real est",
+        "h1": [
+          "Dubai Real Estate Agents Collaboration"
+        ],
+        "title": "10 Best Ultimate Dubai Real Estate Agents Collaboration",
+        "url": "https://www.realestateagentsdubai.com/dubai-real-estate-agents-collaboration/"
+      }
+    },
+    {
+      "slug": "dubai-roi-analysis",
+      "url": "https://dubairoianalysis.com/about/",
+      "observed": {
+        "excerpt": "ABOUT US • ZENITH GROUPProperty experience.Clearer investment thinking.Dubai ROI Analysis helps visitors understand how income, costs and market conditions shape a Dubai property investment. Discover Zenith Group’s integrated property background and the questions behind an informed comparison.BOOK A FREE CONSULTATION →WHO WE AREUnderstanding property.Looking beyond the headline.Zenith Group’s published profile brings together development, design, construction, sales and property management in Dubai. That full property lifecycle provides context",
+        "h1": [
+          "Property experience.Clearer investment thinking."
+        ],
+        "title": "About Dubai ROI Analysis | Zenith Group",
+        "url": "https://dubairoianalysis.com/about/"
+      }
+    },
+    {
+      "slug": "dubai-property-marketing",
+      "url": "https://www.dubaipropertymarketing.com/about-us/",
+      "observed": {
+        "excerpt": "ABOUT US · ZENITH GROUPProperty expertise.A clearer perspective.Discover the development, design, and service experience behind Zenith Group—and a practical approach to understanding Dubai’s property market.Dubai Property Marketing brings property presentation and market context into one clear conversation.Book Free Consultation WHO WE AREConnecting property knowledge.Creating clear conversations.Zenith Group brings together property development, design, construction, interiors, and post-handover services in Dubai.Our purpose on dubaipropertyma",
+        "h1": [
+          "Property expertise.A clearer perspective."
+        ],
+        "title": "About Us | Dubai Property Marketing & Zenith Group",
+        "url": "https://www.dubaipropertymarketing.com/about-us/"
+      }
+    },
+    {
+      "slug": "top-property-agency",
+      "url": "https://toppropertyagency.com/blogs/",
+      "observed": {
+        "excerpt": "HomeBlogsDubai Property BlogPractical guides to finding an agent, buying a property and comparing rental investments in Dubai.November 30, 2026How to Choose a Real Estate Agent in DubaiLearn how to verify a Dubai broker, compare agency services, discuss fees and interview agents before choosing one for your property search.Read articleNovember 30, 2026How to Buy Property in DubaiFollow a practical Dubai property buying process, from budget and ownership checks through offer, finance, registration and handover.Read articleNovember 30, 2026Off-Pl",
+        "h1": [
+          "Dubai Property Blog"
+        ],
+        "title": "Dubai Property Blog | Top Property Agency Dubai",
+        "url": "https://toppropertyagency.com/blogs/"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "slug": "dubai-property-holding",
+      "answer": "What does Dubai property holding mean?Dubai property holding means retaining real estate over a chosen period for personal use, rental income, or potential capital growth. A holding plan should include ownership checks, operating costs, financing, maintenance, and an exit strategy.",
+      "open": true,
+      "question": "What does Dubai property holding mean?"
+    },
+    {
+      "slug": "dubai-roi-analysis",
+      "answer": "How do I calculate gross rental yield in Dubai?Divide annual rental income by the purchase price and multiply by 100. For example, AED 90,000 rent on AED 1,500,000 gives an illustrative 6% gross yield before expenses.",
+      "open": true,
+      "question": "How do I calculate gross rental yield in Dubai?"
+    },
+    {
+      "slug": "dubai-property-marketing",
+      "answer": "What is Dubai property marketing?Dubai property marketing is the presentation and promotion of real estate to a relevant audience. It combines accurate listing details, property photography, location context, search visibility, and a clear route for enquiries.",
+      "open": true,
+      "question": "What is Dubai property marketing?"
+    }
+  ],
+  "forms": [
+    {
+      "slug": "project-investment-roi",
+      "forms": [
+        {
+          "action": null,
+          "fields": [
+            {
+              "label": "اسم",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "label": "بريد إلكتروني",
+              "required": true,
+              "type": "email"
+            },
+            {
+              "label": "هاتف",
+              "required": true,
+              "type": "number"
+            },
+            {
+              "label": "ميزانية",
+              "required": true,
+              "type": "number"
+            },
+            {
+              "label": "تفضيل المنطقة",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "label": "رسالة",
+              "required": true,
+              "type": "textarea"
+            }
+          ],
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "slug": "dubai-property-holding",
+      "forms": [
+        {
+          "action": null,
+          "fields": [
+            {
+              "label": "Name",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "label": "Email",
+              "required": true,
+              "type": "email"
+            },
+            {
+              "label": "Phone",
+              "required": true,
+              "type": "tel"
+            },
+            {
+              "label": "Budget",
+              "required": false,
+              "type": "text"
+            },
+            {
+              "label": "Area Preference",
+              "required": false,
+              "type": "text"
+            },
+            {
+              "label": "Message",
+              "required": true,
+              "type": "textarea"
+            },
+            {
+              "label": "I agree to be contacted about my enquiry.",
+              "required": true,
+              "type": "checkbox"
+            },
+            {
+              "label": null,
+              "required": false,
+              "type": "text"
+            }
+          ],
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "slug": "real-estate-agents-dubai",
+      "forms": [
+        {
+          "action": null,
+          "fields": [
+            {
+              "label": "Name",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "label": "Email",
+              "required": true,
+              "type": "email"
+            },
+            {
+              "label": "Phone",
+              "required": true,
+              "type": "tel"
+            },
+            {
+              "label": "Budget",
+              "required": true,
+              "type": "number"
+            },
+            {
+              "label": "Area Preference",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "label": "Message",
+              "required": true,
+              "type": "textarea"
+            }
+          ],
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "slug": "dubai-roi-analysis",
+      "forms": [
+        {
+          "action": null,
+          "fields": [
+            {
+              "label": "Name",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "label": "Email",
+              "required": true,
+              "type": "email"
+            },
+            {
+              "label": "Phone",
+              "required": true,
+              "type": "tel"
+            },
+            {
+              "label": "Budget",
+              "required": false,
+              "type": "text"
+            },
+            {
+              "label": "Area Preference",
+              "required": false,
+              "type": "text"
+            },
+            {
+              "label": "Message",
+              "required": true,
+              "type": "textarea"
+            },
+            {
+              "label": null,
+              "required": false,
+              "type": "text"
+            }
+          ],
+          "method": "get"
+        }
+      ]
+    },
+    {
+      "slug": "dubai-property-marketing",
+      "forms": [
+        {
+          "action": null,
+          "fields": [
+            {
+              "label": "Name",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "label": "Email",
+              "required": true,
+              "type": "email"
+            },
+            {
+              "label": "Phone",
+              "required": true,
+              "type": "tel"
+            },
+            {
+              "label": "Budget",
+              "required": false,
+              "type": "text"
+            },
+            {
+              "label": "Area Preference",
+              "required": false,
+              "type": "text"
+            },
+            {
+              "label": "Message",
+              "required": true,
+              "type": "textarea"
+            },
+            {
+              "label": null,
+              "required": false,
+              "type": "text"
+            }
+          ],
+          "method": "get"
+        }
+      ]
+    }
+  ]
+}
