@@ -49,6 +49,10 @@ The owner has selected [pooledinvestmentindubai.com](https://pooledinvestmentind
 
 This candidate does not prove that any catalogued live ChatGPT Site is connected to CRM. No live Site, cloud n8n workflow, customer message, AI response or human approval was changed or executed. The original website catalog and its count reconciliation are unaffected.
 
+The [six-field local bridge at fddf526](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/fddf5262335fc2c4de9e9b8874a48dcc9769188b/examples/website-enquiry/ELEMENTOR-BRIDGE.md) addresses the selected form's data-retention gap in the local rehearsal. Its [native-service report](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/fddf5262335fc2c4de9e9b8874a48dcc9769188b/examples/website-enquiry/elementor-verification.json) records four passing cases, with phone prefixes, exact AED budget and Arabic area independently checked in CRM. WordPress installation and actual staging submission remain unverified.
+
+The [hosted CRM run 49749713461](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49749713461) passed at this revision, including 17 regression tests, seven baseline cases, seven recovery scenarios and four bridge cases. The [archived hosted bridge report](evidence/2026-12-16/six-field/elementor-verification.json) came from artifact `website-crm-result`, ID 16976242275. It explicitly records that no public website submission or WordPress installation occurred.
+
 Before claiming a connected live journey, verify an authorized staging Site and CRM together, record the approval decision and outbound delivery to approved test recipients, validate coordination and crash recovery for the intended deployment topology, and document ownership and retention. Business impact requires an observed pilot.
 
 The practical portfolio contribution is inspectable integration code and measured behavior. It does not establish production readiness, hiring outcomes or a percentage increase in profile value.
