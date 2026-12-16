@@ -52,3 +52,15 @@ Repeated titles identify review candidates; they do not establish identical sour
 
 The public catalog excludes titles, URLs, project IDs and access lists for restricted/shared projects. The count of project records should not be promoted as a count of independent production applications, customers or proven lead-generation systems.
 
+
+## Recheck and approved claim wording
+
+A fresh completed owner/editor listing on 16 December 2026 reproduced the counts above: 264 owned and one additional shared editable Site. All owner pages were exhausted. The reported 276 remains unverified; the available evidence cannot identify the additional 12 owned developments.
+
+[Machine-readable inventory summary](evidence/2026-12-16/inventory-summary.json)
+
+Use this wording while the discrepancy is open:
+
+> Developed an AI-assisted website portfolio using ChatGPT Sites. The connected account lists 264 owned Site projects; 145 are marked public, with six documented website case studies.
+
+To substantiate 276, reconcile an authoritative website export or historical list against the current account. Record any other-account or removed projects only when evidence identifies them, and distinguish independent websites from revisions and variants. Do not count saved versions as additional websites.

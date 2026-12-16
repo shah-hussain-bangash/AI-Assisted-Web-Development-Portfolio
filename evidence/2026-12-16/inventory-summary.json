@@ -1,0 +1,27 @@
+{
+  "observed_date": "2026-12-16",
+  "method": "Connected Sites list_sites: owner role, limit 50, six pages, terminal cursor; separate editor role listing, terminal cursor",
+  "counts": {
+    "owned_projects": 264,
+    "unique_owned_project_ids": 264,
+    "public_owned_projects": 145,
+    "custom_access_owned_projects": 119,
+    "owned_projects_with_live_url": 260,
+    "shared_editable_projects": 1,
+    "additional_shared_projects": 1,
+    "distinct_public_titles": 137,
+    "repeated_public_title_groups": 5
+  },
+  "claims": {
+    "reported_development_total": 276,
+    "reported_total_status": "Owner-reported; not reconciled by available inventory",
+    "verified_owned_inventory": 264,
+    "owned_inventory_shortfall_to_reported_total": 12,
+    "listed_owned_plus_additional_shared": 265,
+    "unique_independent_products": "Not established",
+    "customer_adoption": "Not measured"
+  },
+  "publication_boundary": "Aggregate counts only for restricted/shared Sites. No restricted titles, URLs, project IDs, sharing identities or credentials included.",
+  "recommended_profile_statement": "Developed an AI-assisted website portfolio using ChatGPT Sites. The connected account lists 264 owned Site projects; 145 are marked public, with six documented website case studies.",
+  "remaining_evidence_needed": "An authoritative historical/exported website list or other-account inventory accounting for the additional 12 owned developments; identify revisions/variants separately."
+}
