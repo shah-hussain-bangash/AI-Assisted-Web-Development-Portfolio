@@ -12,6 +12,7 @@
 - Six case studies with observed scope, contribution boundaries and reproduction steps.
 - Findings and acceptance criteria for the owning Site chats.
 - Repository integrity checker and screenshot checksums.
+- [Website-to-n8n-to-native-CRM candidate](INTEGRATION-STATUS.md): seven local and seven hosted HTTP checks, separate browser create/replay evidence, and an archived hosted result. This standalone demonstration does not establish that a catalogued live Site is connected.
 
 ## Remaining external acceptance and optional expansion
 
