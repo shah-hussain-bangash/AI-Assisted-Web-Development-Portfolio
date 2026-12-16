@@ -1,0 +1,37 @@
+{
+  "record_type": "read_only_form_inspection_and_proposed_adapter_mapping",
+  "observed_on": "2026-12-16",
+  "website_reference_url": "https://pooledinvestmentindubai.com/",
+  "owner_reported_status": "still working",
+  "platform_markers_observed": ["WordPress asset paths", "Elementor form"],
+  "public_form": {
+    "name": "New Form",
+    "method": "post",
+    "post_id": "20",
+    "form_id": "5166235c",
+    "configured_server_actions": "not observable from public markup",
+    "request_id_field_observed": false
+  },
+  "fields": [
+    {"label": "Name", "source": "form_fields[name]", "html_type": "text", "required": true, "proposed_target": "name"},
+    {"label": "Email", "source": "form_fields[email]", "html_type": "email", "required": true, "proposed_target": "email"},
+    {"label": "Phone", "source": "form_fields[field_809bbf1]", "html_type": "number", "required": true, "proposed_target": "phone", "proposed_storage_type": "string"},
+    {"label": "Budget", "source": "form_fields[field_fddfc31]", "html_type": "number", "required": true, "proposed_target": "budget_amount", "proposed_currency": "AED"},
+    {"label": "Area Preference", "source": "form_fields[field_daf24c2]", "html_type": "text", "required": true, "proposed_target": "area_preference"},
+    {"label": "Message", "source": "form_fields[message]", "html_type": null, "required": true, "proposed_target": "message"}
+  ],
+  "staging_targets": {
+    "confirmed": false,
+    "website_url": null,
+    "n8n_workflow_name": null,
+    "crm_workspace_name": null,
+    "gateway_host": null
+  },
+  "verification": {
+    "public_markup_inspected": true,
+    "form_submitted": false,
+    "website_changed": false,
+    "connected_crm_verified": false,
+    "outbound_delivery_verified": false
+  }
+}

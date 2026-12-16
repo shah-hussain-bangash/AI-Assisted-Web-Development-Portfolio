@@ -45,6 +45,8 @@ The ledger and generated credentials were removed with the disposable services a
 
 ## What remains separate
 
+The owner has selected [pooledinvestmentindubai.com](https://pooledinvestmentindubai.com/) as a candidate website and reported that development is ongoing. Its public WordPress/Elementor form has been inspected without submission. The [site-specific handoff and six-field mapping](integrations/pooled-investment/README.md) explain the required adapter; the separate staging URL and test services are not yet identified. This is not a new entry in the ChatGPT Sites inventory.
+
 This candidate does not prove that any catalogued live ChatGPT Site is connected to CRM. No live Site, cloud n8n workflow, customer message, AI response or human approval was changed or executed. The original website catalog and its count reconciliation are unaffected.
 
 Before claiming a connected live journey, verify an authorized staging Site and CRM together, record the approval decision and outbound delivery to approved test recipients, validate coordination and crash recovery for the intended deployment topology, and document ownership and retention. Business impact requires an observed pilot.
