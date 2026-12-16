@@ -23,10 +23,30 @@ The test used synthetic data, generated short-lived credentials and disposable c
 
 These runs checked candidate `ad1464edd025b89a1dcd8910378bf9bb193077f2` against main. The first hosted CRM attempt failed while downloading the n8n image because of a registry TLS handshake timeout, before application verification. The rerun passed without a code change. The PR remains separate from main; no merge or deployment was performed.
 
+## Subsequent durable-delivery milestone
+
+Candidate `b3d897042ffa7adc07c0d1e6a3a17e96e214533b` extends the same PR with a single-host SQLite request ledger. A committed claim precedes the remote call; completed requests return cached results. Changed-payload reuse conflicts, while processing or unknown requests hold the normalized email. A unique marker in CRM permits independent persistence reconciliation without resending.
+
+Validation completed locally and in the [successful hosted run 49742427613](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49742427613):
+
+- Eight controlled regression tests cover concurrent send counting, changed payloads, uncertain responses and a separate process exiting after a claim. These are controlled-transports tests.
+- Seven baseline HTTP checks use actual n8n and Odoo.
+- Seven delivery/recovery scenarios include eight simultaneous same-key requests producing one CRM record and one ledger attempt. An explicitly injected timeout after a real CRM write held retries until a unique CRM marker confirmed persistence. An injected failure before sending left an empty CRM read unresolved. These faults are deliberate tests, not observed provider outages.
+- A separate local browser test retained the same request ID through repeat submission and page reload. Independent CRM and ledger reads confirmed one record and one attempt.
+
+Evidence:
+
+- [Recovery contract and limitations](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/b3d897042ffa7adc07c0d1e6a3a17e96e214533b/examples/website-enquiry/DELIVERY-RECOVERY.md)
+- [Local delivery/recovery result](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/b3d897042ffa7adc07c0d1e6a3a17e96e214533b/examples/website-enquiry/delivery-verification.json)
+- [Local browser retry result and screenshot checksum](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/b3d897042ffa7adc07c0d1e6a3a17e96e214533b/examples/website-enquiry/delivery-browser-verification.json)
+- [Archived hosted baseline result](evidence/2026-12-16/durable-delivery/verification.json) and [hosted delivery/recovery result](evidence/2026-12-16/durable-delivery/delivery-verification.json), downloaded from artifact `website-crm-result`, ID 16973112866.
+
+The ledger and generated credentials were removed with the disposable services after local verification. This protection applies only to workers sharing that single-host database. Direct n8n calls bypass it; a processing claim left by a crashed worker remains held for investigation. No distributed exactly-once guarantee is established.
+
 ## What remains separate
 
 This candidate does not prove that any catalogued live ChatGPT Site is connected to CRM. No live Site, cloud n8n workflow, customer message, AI response or human approval was changed or executed. The original website catalog and its count reconciliation are unaffected.
 
-Before claiming a connected live journey, verify an authorized staging Site and CRM together, record the approval decision and outbound delivery to approved test recipients, test atomic concurrent deduplication and ambiguous-delivery recovery, and document ownership and retention. Business impact requires an observed pilot.
+Before claiming a connected live journey, verify an authorized staging Site and CRM together, record the approval decision and outbound delivery to approved test recipients, validate coordination and crash recovery for the intended deployment topology, and document ownership and retention. Business impact requires an observed pilot.
 
 The practical portfolio contribution is inspectable integration code and measured behavior. It does not establish production readiness, hiring outcomes or a percentage increase in profile value.

@@ -13,6 +13,7 @@
 - Findings and acceptance criteria for the owning Site chats.
 - Repository integrity checker and screenshot checksums.
 - [Website-to-n8n-to-native-CRM candidate](INTEGRATION-STATUS.md): seven local and seven hosted HTTP checks, separate browser create/replay evidence, and an archived hosted result. This standalone demonstration does not establish that a catalogued live Site is connected.
+- The same candidate now includes durable gateway request tracking: eight controlled regression tests, seven delivery/recovery scenarios locally and on GitHub, browser retry/reload evidence and archived hosted reports. Protection is bounded to a single shared gateway database; live Site and message-delivery acceptance remain separate.
 
 ## Remaining external acceptance and optional expansion
 
