@@ -1,0 +1,36 @@
+{
+  "observed_on": "2026-12-17",
+  "scope": "Synthetic local SQLite recovery tests and existing disposable native CRM/SMTP rehearsal",
+  "repository": "shah-hussain-bangash/n8n-ai-automation-portfolio",
+  "pull_request": 30,
+  "candidate_revision": "29ca8631acd8637577ac654c3f144f5d56c9276e",
+  "local_tests": {
+    "status": "passed",
+    "total": 34,
+    "new_recovery_tests": 7,
+    "existing_tests": 27
+  },
+  "hosted_check": {
+    "run_id": 49995166916,
+    "url": "https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49995166916",
+    "conclusion": "success",
+    "head_sha": "29ca8631acd8637577ac654c3f144f5d56c9276e"
+  },
+  "recovery_coverage": [
+    "online WAL snapshot and quarantined restore",
+    "accepted receipt retained; runtime blocked on restored ledger",
+    "processing request held as unknown without changing source",
+    "approved-but-unsent draft held as unknown",
+    "stale snapshot missing newer work cannot resume runtime",
+    "wrong checksum and existing destination rejected",
+    "missing and corrupt sources leave no published snapshot"
+  ],
+  "limits": {
+    "merged": false,
+    "deployed": false,
+    "company_data_used": false,
+    "odoo_restore_tested": false,
+    "production_recovery_objectives_measured": false,
+    "quarantine_release_implemented": false
+  }
+}

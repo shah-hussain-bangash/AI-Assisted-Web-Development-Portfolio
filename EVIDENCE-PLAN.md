@@ -23,6 +23,10 @@
 - Merged CRM, approval, disposable SMTP capture and lost-acknowledgement evidence linked in [integration status](INTEGRATION-STATUS.md).
 - Live deployment remains pending; company hosting access is not required for the published portfolio evidence.
 
+## Recovery readiness candidate
+
+[PR #30](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/pull/30) adds SQLite backup and quarantined offline restore. Seven recovery tests passed with 27 existing tests locally and on GitHub; the hosted CRM/SMTP rehearsal also passed. [Operations readiness and remaining acceptance](OPERATIONS-READINESS.md). This candidate is not merged or deployed, and no production recovery objective is claimed.
+
 ## Remaining external acceptance and optional expansion
 
 - Reconcile the reported 276 against an authoritative independent historical/account list. The current lists do not explain the difference.
