@@ -15,6 +15,12 @@
 - [Website-to-n8n-to-native-CRM candidate](INTEGRATION-STATUS.md): seven local and seven hosted HTTP checks, separate browser create/replay evidence, and an archived hosted result. This standalone demonstration does not establish that a catalogued live Site is connected.
 - The same candidate now includes durable gateway request tracking: eight controlled regression tests, seven delivery/recovery scenarios locally and on GitHub, browser retry/reload evidence and archived hosted reports. Protection is bounded to a single shared gateway database; live Site and message-delivery acceptance remain separate.
 
+## Completed on 17 December 2026
+
+- n8n PR #1 reviewed and merged; post-merge CI passed.
+- Merged CRM, approval, disposable SMTP capture and lost-acknowledgement evidence linked in [integration status](INTEGRATION-STATUS.md).
+- Live deployment remains pending; company hosting access is not required for the published portfolio evidence.
+
 ## Remaining external acceptance and optional expansion
 
 - Reconcile the reported 276 against an authoritative independent historical/account list. The current lists do not explain the difference.

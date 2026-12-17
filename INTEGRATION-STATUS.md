@@ -1,5 +1,14 @@
 # Website-to-CRM integration evidence
 
+## Merged and verified · 17 December 2026
+
+[PR #1](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/pull/1) was reviewed and merged into `main` at [`e0164d1`](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/commit/e0164d183ae127d1b2f75913e974ece34a2a5e40). The [post-merge GitHub Actions run](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49982641131) passed. The reviewed application code was preserved; newer main-branch portfolio content was retained.
+
+The merged evidence includes 27 passing local enquiry tests, real disposable n8n/Odoo CRM persistence, exact-draft approval checks, one synthetic email captured in a disposable Mailpit inbox, and a controlled lost-acknowledgement case that holds replay after SMTP acceptance. The reviewer was simulated. [Merged case study](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/e0164d183ae127d1b2f75913e974ece34a2a5e40/docs/REAL_ESTATE_LEAD_CASE_STUDY.md) · [Archived CRM/approval evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/e0164d183ae127d1b2f75913e974ece34a2a5e40/docs/evidence/2026-12-16/website-crm-and-approval.json)
+
+Live deployment remains pending at the owner's direction. No cPanel access is requested. Authenticated independent human approval, actual company-site integration, external-recipient delivery and measured business impact are not established by these rehearsals. Earlier candidate milestones below are retained as dated history.
+
+
 ## Verified local candidate · 16 December 2026
 
 The [n8n portfolio candidate in PR #1](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/pull/1) adds a standalone website enquiry form, a loopback gateway, an actual n8n production webhook and native Odoo CRM search/create/update nodes.
@@ -21,7 +30,7 @@ The test used synthetic data, generated short-lived credentials and disposable c
 - [Existing n8n rehearsal run 49739729884](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/actions/runs/49739729884): succeeded.
 - [Archived hosted CRM result](evidence/2026-12-16/hosted-crm-verification.json): downloaded from artifact `website-crm-result`, ID 16971756747. The report records the hosted timestamp and exact image digests.
 
-These runs checked candidate `ad1464edd025b89a1dcd8910378bf9bb193077f2` against main. The first hosted CRM attempt failed while downloading the n8n image because of a registry TLS handshake timeout, before application verification. The rerun passed without a code change. The PR remains separate from main; no merge or deployment was performed.
+These runs checked candidate `ad1464edd025b89a1dcd8910378bf9bb193077f2` against main. The first hosted CRM attempt failed while downloading the n8n image because of a registry TLS handshake timeout, before application verification. The rerun passed without a code change. At that milestone the PR had not been merged or deployed; the later merge is recorded above.
 
 ## Subsequent durable-delivery milestone
 
@@ -47,7 +56,7 @@ The ledger and generated credentials were removed with the disposable services a
 
 The owner has selected [pooledinvestmentindubai.com](https://pooledinvestmentindubai.com/) as a candidate website and reported that development is ongoing. Its public WordPress/Elementor form has been inspected without submission. The [site-specific handoff and six-field mapping](integrations/pooled-investment/README.md) explain the required adapter; the separate staging URL and test services are not yet identified. This is not a new entry in the ChatGPT Sites inventory.
 
-This candidate does not prove that any catalogued live ChatGPT Site is connected to CRM. No live Site, cloud n8n workflow, customer message, AI response or human approval was changed or executed. The original website catalog and its count reconciliation are unaffected.
+This candidate does not prove that any catalogued live ChatGPT Site is connected to CRM. The rehearsal does not establish a live Site connection, external customer delivery, AI response quality or authenticated human approval. A separate unpublished n8n Cloud intake dry run is recorded in the merged evidence; its CRM nodes were deactivated and disconnected from the test path. The original website catalog and its count reconciliation are unaffected.
 
 The [six-field local bridge at fddf526](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/fddf5262335fc2c4de9e9b8874a48dcc9769188b/examples/website-enquiry/ELEMENTOR-BRIDGE.md) addresses the selected form's data-retention gap in the local rehearsal. Its [native-service report](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/fddf5262335fc2c4de9e9b8874a48dcc9769188b/examples/website-enquiry/elementor-verification.json) records four passing cases, with phone prefixes, exact AED budget and Arabic area independently checked in CRM. WordPress installation and actual staging submission remain unverified.
 
