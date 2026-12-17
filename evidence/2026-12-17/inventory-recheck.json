@@ -1,0 +1,49 @@
+{
+  "observed_on": "2026-12-17",
+  "source": "Connected Sites owner and editor listings",
+  "owner_pages": 6,
+  "owner_terminal_cursor": true,
+  "owner_partial_results": false,
+  "owned_project_records": 264,
+  "unique_owned_project_ids": 264,
+  "owned_access_counts": {
+    "custom": 119,
+    "public": 145
+  },
+  "owned_projects_with_live_url": 260,
+  "unique_owned_live_urls": 260,
+  "public_owned_project_records": 145,
+  "distinct_public_titles": 137,
+  "repeated_public_title_groups": 5,
+  "editor_pages": 1,
+  "editor_terminal_cursor": true,
+  "shared_editable_project_records": 1,
+  "combined_unique_owned_and_shared_ids": 265,
+  "reported_total": 276,
+  "gap_against_owned": 12,
+  "gap_against_combined": 11,
+  "public_catalog_comparison": {
+    "recorded_rows": 145,
+    "current_public_live_url_count": 145,
+    "added_public_url_count": 3,
+    "removed_public_url_count": 3,
+    "normalization": "case-folded URL with trailing slashes removed"
+  },
+  "claim_status": "276 is not established by the current connected account inventory",
+  "publication_scope": "Aggregate counts only for restricted/shared projects; no private titles, URLs, project IDs or access lists included",
+  "public_url_replacements": [
+    {
+      "previous": "https://overseasbrokerstoworkwithdubaidevelopers.zenithdevelo-8780.chatgpt.site",
+      "current": "https://overseasbrokerstoworkwithdubaidevelopers.com"
+    },
+    {
+      "previous": "https://www.realestateagentsdubai.com",
+      "current": "https://realestateagentsdubai.com"
+    },
+    {
+      "previous": "https://howtochoosearealestateagent.zenithdevelo-8780.chatgpt.site",
+      "current": "https://howtochoosearealestateagent.com"
+    }
+  ],
+  "functional_review_repeated": false
+}

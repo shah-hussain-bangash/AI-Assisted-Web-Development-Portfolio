@@ -1,6 +1,6 @@
 # Public website catalog
 
-Inventory observed 16 December 2026. This lists 145 Sites marked public in the connected account. A published URL is not proof of current reachability, customer adoption or backend functionality. Related titles and domains may represent variants; independent-product counts remain unverified.
+Inventory rechecked 17 December 2026; browser reviews and captures remain dated 16 December 2026. This lists 145 Sites marked public in the connected account. A published URL is not proof of current reachability, customer adoption or backend functionality. Related titles and domains may represent variants; independent-product counts remain unverified.
 
 | Website | Published URL | Review status |
 | --- | --- | --- |
@@ -11,9 +11,9 @@ Inventory observed 16 December 2026. This lists 145 Sites marked public in the c
 | How to Invest in Dubai | [Open website](https://howtoinvestindubai.com) | Functional review pending |
 | Invest in Property in Dubai | [Open website](https://investinpropertyindubai.com) | Functional review pending |
 | What Is the Commission in Dubai Real Estate | [Open website](https://whatisthecommissionindubairealestate.com) | Functional review pending |
-| Overseas Brokers to Work With Dubai Developers | [Open website](https://overseasbrokerstoworkwithdubaidevelopers.zenithdevelo-8780.chatgpt.site) | Functional review pending |
-| Real Estate Agents Dubai | [Open website](https://www.realestateagentsdubai.com) | [Bounded browser review](case-studies/real-estate-agents-dubai.md) |
-| How to Choose a Real Estate Agent in Dubai | [Open website](https://howtochoosearealestateagent.zenithdevelo-8780.chatgpt.site) | Functional review pending |
+| Overseas Brokers to Work With Dubai Developers | [Open website](https://overseasbrokerstoworkwithdubaidevelopers.com) | Functional review pending |
+| Real Estate Agents Dubai | [Open website](https://realestateagentsdubai.com) | [Bounded browser review](case-studies/real-estate-agents-dubai.md), captured 16 December at the www URL; canonical listing refreshed 17 December |
+| How to Choose a Real Estate Agent in Dubai | [Open website](https://howtochoosearealestateagent.com) | Functional review pending |
 | Dubai Property Holding | [Open website](https://dubaipropertyholding.com) | [Bounded browser review](case-studies/dubai-property-holding.md) |
 | Dubailand Property — Zenith Group | [Open website](https://dubailandproperty.com) | Functional review pending |
 | Can International Agents Get Commission from Dubai Developers? | [Open website](https://canforeignagentsearncommissionindubai.com) | Functional review pending |

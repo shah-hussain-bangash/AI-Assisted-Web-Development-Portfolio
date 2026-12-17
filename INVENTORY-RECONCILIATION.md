@@ -1,5 +1,22 @@
 # Inventory reconciliation
 
+## Rechecked 17 December 2026
+
+The owner listing was read through all six pages to its terminal cursor, with no partial-results flag. The separate editor listing also reached its terminal cursor. Counts remain **264 unique owned records**, **145 public**, **119 custom-access**, and **one additional shared editable record**: **265 unique records combined**. This still does not establish the reported 276; the gaps remain 12 against owned records or 11 against the combined inventory.
+
+The 145 public live URLs were compared with the catalog after removing trailing slashes and folding case. Three listed URLs changed; their titles match the corresponding catalog entries. These are catalog URL replacements, not three additional projects. No HTTP redirect, reachability or new browser/functionality test is implied by the account metadata.
+
+| Previously recorded public URL | Current public URL from account metadata |
+| --- | --- |
+| https://overseasbrokerstoworkwithdubaidevelopers.zenithdevelo-8780.chatgpt.site | https://overseasbrokerstoworkwithdubaidevelopers.com |
+| https://www.realestateagentsdubai.com | https://realestateagentsdubai.com |
+| https://howtochoosearealestateagent.zenithdevelo-8780.chatgpt.site | https://howtochoosearealestateagent.com |
+
+The Real Estate Agents Dubai browser review and screenshots remain historical evidence from the www URL on 16 December. The catalog now uses the current non-www URL and labels that distinction. [Aggregate recheck record](evidence/2026-12-17/inventory-recheck.json) contains no restricted-project names, URLs, IDs or access lists.
+
+## Historical observation · 16 December 2026
+
+
 Observed 16 December 2026 through the connected Sites account.
 
 | Measure | Observed count |

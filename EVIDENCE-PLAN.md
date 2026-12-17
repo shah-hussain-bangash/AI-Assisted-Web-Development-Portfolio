@@ -17,6 +17,8 @@
 
 ## Completed on 17 December 2026
 
+- Fresh owner/editor inventory reached terminal cursors: 264 owned, 145 public and one additional shared editable record. Three public catalog URLs refreshed; historical browser evidence retained. The reported 276 remains unresolved.
+
 - n8n PR #1 reviewed and merged; post-merge CI passed.
 - Merged CRM, approval, disposable SMTP capture and lost-acknowledgement evidence linked in [integration status](INTEGRATION-STATUS.md).
 - Live deployment remains pending; company hosting access is not required for the published portfolio evidence.
