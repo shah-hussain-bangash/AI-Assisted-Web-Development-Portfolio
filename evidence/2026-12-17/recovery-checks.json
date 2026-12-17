@@ -26,11 +26,17 @@
     "missing and corrupt sources leave no published snapshot"
   ],
   "limits": {
-    "merged": false,
+    "merged": true,
     "deployed": false,
     "company_data_used": false,
     "odoo_restore_tested": false,
     "production_recovery_objectives_measured": false,
     "quarantine_release_implemented": false
+  },
+  "merge": {
+    "commit": "0eb84c99b19f2c2f2d79a05acc0da7cd83496b4f",
+    "merged_at": "2026-12-17T06:53:42Z",
+    "reviewed_application_diff_after_merge": "none",
+    "deployed": false
   }
 }
